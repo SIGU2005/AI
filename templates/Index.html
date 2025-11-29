@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Number Predictor</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <h1>AI Number Prediction</h1>
+        <p>Enter a sequence of numbers and let AI predict the next one!</p>
+
+        <div class="input-box">
+            <label>Enter numbers (comma separated):</label>
+            <input type="text" id="numInput" placeholder="Example: 2, 4, 6, 8" />
+        </div>
+
+        <button id="predictBtn" onclick="predict()">Predict</button>
+
+        <div id="loading" class="hidden">⏳ Predicting...</div>
+
+        <div id="result" class="hidden">
+            <h2>Predicted Next Number:</h2>
+            <p id="predictedValue"></p>
+        </div>
+
+        <footer>
+            <p>AI Project • Number Sequence Predictor</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
