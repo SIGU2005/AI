@@ -1,0 +1,145 @@
+/* ================================
+   GLOBAL PAGE BACKGROUND
+   ================================ */
+body {
+    background-image: url("Ai.jpg"); /* your custom image */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+
+    min-height: 100vh;
+}
+
+/* Removed the dark overlay – clean background only */
+
+
+/* ================================
+   MAIN CONTAINER (Soft Crystal Glass)
+   ================================ */
+.container {
+    width: 500px;
+    padding: 40px;
+    margin: 90px auto;
+
+    background: rgba(255, 255, 255, 0.35); /* softer, brighter */
+    backdrop-filter: blur(15px) saturate(180%);
+
+    border-radius: 22px;
+    text-align: center;
+
+    border: 2px solid rgba(255, 255, 255, 0.45);
+
+    box-shadow: 
+        0 10px 25px rgba(0, 0, 0, 0.15),
+        0 0 40px rgba(255, 255, 255, 0.45);
+
+    animation: fadeIn 1s ease;
+}
+
+/* Title */
+.container h2 {
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: 600;
+
+    text-shadow: 0 0 12px rgba(255, 255, 255, 0.6);
+    margin-bottom: 25px;
+}
+
+
+/* ================================
+   TEXTAREA (Bright Glass Input)
+   ================================ */
+textarea {
+    width: 100%;
+    height: 150px;
+
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+
+    padding: 14px;
+    font-size: 17px;
+
+    background: rgba(255, 255, 255, 0.55);
+    backdrop-filter: blur(10px);
+
+    outline: none;
+    resize: none;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+
+    transition: 0.25s;
+}
+
+textarea:focus {
+    background: rgba(255, 255, 255, 0.85);
+    border-color: #8ac6ff;
+
+    box-shadow: 0 0 15px rgba(138, 198, 255, 0.8);
+}
+
+
+/* ================================
+   BUTTON (Soft Glow Pastel)
+   ================================ */
+button {
+    margin-top: 20px;
+    padding: 14px 40px;
+
+    background: linear-gradient(135deg, #7ab8ff, #3e92ff);
+    color: white;
+
+    border: none;
+    border-radius: 40px;
+
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 600;
+
+    box-shadow: 0 6px 20px rgba(62, 146, 255, 0.35);
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 
+        0 10px 25px rgba(62, 146, 255, 0.55),
+        0 0 12px rgba(255, 255, 255, 0.6);
+}
+
+
+/* ================================
+   RESULT BOX (Soft Crystal)
+   ================================ */
+#resultBox {
+    margin-top: 30px;
+    padding: 20px;
+
+    background: rgba(255, 255, 255, 0.30);
+    backdrop-filter: blur(12px);
+
+    color: #ffffff;
+    font-size: 22px;
+    letter-spacing: 0.5px;
+
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+
+    display: none;
+
+    animation: fadeIn 1s ease;
+}
+
+
+/* ================================
+   ANIMATIONS
+   ================================ */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to   { opacity: 1; transform: translateY(0); }
+}

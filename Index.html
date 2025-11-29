@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Sentiment Analyzer</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <textarea id="userText"
+            placeholder="Type your sentence here..."></textarea>
+        
+        <button onclick="analyzeSentiment()">Analyze Sentiment</button>
+
+        <div id="result-box">
+            <h2>Result</h2>
+            <p id="sentiment"></p>
+            <p id="polarity"></p>
+            <p id="confidence"></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>AI Project • HTML + CSS + JS + Flask</p>
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
